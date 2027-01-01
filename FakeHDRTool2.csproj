@@ -1,22 +1,21 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <OutputType>WinExe</OutputType>
-    <TargetFramework>net8.0-windows</TargetFramework>
-    <Nullable>enable</Nullable>
-    <UseWindowsForms>true</UseWindowsForms>
-    <ImplicitUsings>enable</ImplicitUsings>
-  </PropertyGroup>
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<AssemblyName>AutoHDRPro</AssemblyName>
+		<Product>Auto HDR Pro</Product>
+		<Description>Real-Time DirectX 11 Inverse Tone Mapping Overlay</Description>
+		<Copyright>Copyright © 2027</Copyright>
+		<Version>1.0.0</Version>
+	</PropertyGroup>
 
-  <ItemGroup>
-    <PackageReference Include="Vortice.D3DCompiler" Version="3.9.0" />
-    <PackageReference Include="Vortice.Direct3D11" Version="3.9.0" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Update="FakeHDR.hlsl">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
-  </ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Vortice.D3DCompiler" Version="3.9.0" />
+		<PackageReference Include="Vortice.Direct3D11" Version="3.9.0" />
+	</ItemGroup>
 
 </Project>
