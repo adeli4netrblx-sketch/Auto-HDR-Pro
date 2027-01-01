@@ -1,3 +1,4 @@
+<img width="1882" height="982" alt="Screenshot 2027-01-01 193153" src="https://github.com/user-attachments/assets/57c29556-b725-404f-847c-90709712c030" />
 Auto HDR Pro
 
 A lightweight, real-time DirectX 11 Inverse Tone Mapping (iTMO) overlay for Windows that brings authentic HDR luminance expansion, deep OLED contrast, and soft optical bloom to any SDR game—with zero game file modification and minimal FPS impact.
