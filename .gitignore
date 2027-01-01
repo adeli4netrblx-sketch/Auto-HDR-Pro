@@ -1,0 +1,15 @@
+Visual Studio / .NET Build Outputs
+
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+PublishProfiles/
+
+Packaged Releases (upload .exe to GitHub Releases instead)
+
+*.exe
+*.pdb
